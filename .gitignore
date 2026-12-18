@@ -1,4 +1,6 @@
 node_modules/
+/.runtime
+/bootstrap/cache/
 test-results/
 playwright-report/
 .env
